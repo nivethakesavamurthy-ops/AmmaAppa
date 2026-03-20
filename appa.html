@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Appa 💙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="father-theme">
+
+<h2>Clue: Your favourite colour 💙</h2>
+
+<input type="password" id="pass">
+<button onclick="check('yellow','father-theme')">Unlock 🎁</button>
+
+<p id="statusMsg"></p>
+
+<div id="content" class="hidden">
+
+<audio id="music" src="APPA.mp3" loop></audio>
+
+<h1>Click the gift 🎁</h1>
+
+<img src="gift.png" class="gift" onclick="openGift()">
+
+<p id="message" class="hidden">
+💙Vanako Kumaru!!! நா கேக்குறதுலாம் வாங்கி கொடுத்து 19 வருஷமா என்ன பத்திரமா வலதுனதுக்கு நன்றி Kumaru😘😘😘❤️❤️❤️🫂🫂🫂
+</p>
+
+<h2>More surprises 🎁</h2>
+
+<img src="gift.png" class="gift" onclick="showPhoto('p1')">
+<img src="gift.png" class="gift" onclick="showPhoto('p2')">
+
+<div id="p1" class="hidden">
+    <img src="APPA.jpeg" width="220">
+</div>
+
+<div id="p2" class="hidden">
+    <video width="250" muted>
+        <source src="APPA.mp4" type="video/mp4">
+    </video>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

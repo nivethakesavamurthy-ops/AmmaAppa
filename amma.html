@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Amma 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="mother-theme">
+
+<h2>Clue: Your favourite sweet 💕</h2>
+
+<input type="password" id="pass">
+<button onclick="check('gulabjamun','mother-theme')">Unlock 🎁</button>
+
+<p id="statusMsg"></p>
+
+<div id="content" class="hidden">
+
+<audio id="music" src="AMMA.mp3" loop></audio>
+
+<h1>Click the gift 🎁</h1>
+
+<img src="gift.png" class="gift" onclick="openGift()">
+
+<p id="message" class="hidden">
+❤️ Heyy Sangee!!!, என்னா இவ்ளோ நாள் என் torture எல்லாம் பொறுத்துகிட்டதுக்கு மிக்க நன்றி தாய்குலமே 🫂🫂🫂❤️❤️❤️😘😘😘!!!
+</p>
+
+<h2>More surprises 🎀</h2>
+
+<img src="gift.png" class="gift" onclick="showPhoto('p1')">
+<img src="gift.png" class="gift" onclick="showPhoto('p2')">
+
+<div id="p1" class="hidden">
+    <img src="AMMA.jpeg" width="220">
+</div>
+
+<div id="p2" class="hidden">
+    <video width="250" muted>
+        <source src="AMMA.mp4" type="video/mp4">
+    </video>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

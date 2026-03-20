@@ -1,0 +1,63 @@
+
+body {
+    font-family: 'Comic Sans MS';
+    text-align: center;
+    margin: 0;
+}
+
+/* LOGIN THEME */
+.login-theme {
+    background: black;
+    color: gold;
+}
+
+/* MOM THEME */
+.mother-theme {
+    background: #e6ccff;
+    color: #ff66b2;
+}
+
+/* DAD THEME */
+.father-theme {
+    background: #fff176;
+    color: #1565c0;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.main-photo {
+    width: 250px;
+    border-radius: 20px;
+}
+
+button {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* FLOATING GIFT */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.gift {
+    width: 120px;
+    animation: float 2s infinite ease-in-out;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+#statusMsg {
+    font-weight: bold;
+    margin-top: 10px;
+}
